@@ -31,9 +31,9 @@ javac -d out src/Student.java src/Course.java src/Main.java
 java -cp out Main
 ```
 
-## Example output and screenshot
+## Example output
 
-This is the expected output for the sample records in `Main`:
+The program was compiled and run with the sample records in `Main`. It produced:
 
 ```text
 STUDENTS
@@ -54,7 +54,15 @@ Honors students: 3
 Total credits: 234
 ```
 
-**Screenshot to add:** after running the program, save a screenshot of the terminal as `docs/screenshots/program-output.png` and replace this note with:
+## Results and analysis
+
+The five GPAs add up to 17.75, so the course average is 17.75 divided by 5, or 3.55. Noah Reed has the most earned credits, with 60. Ava Patel has the highest GPA at 3.91. Maya Chen, Lena Park, and Ava Patel meet the honors cutoff of 3.5, giving three honors students. The five credit totals add up to 234.
+
+These results show that the course calculation finds an average and a credit leader, while the array methods find the top GPA, count honors students, and add earned credits. The current sample fills all five course positions; the methods also skip empty array positions when they occur.
+
+## Screenshot
+
+Add a screenshot of the program running in a terminal as `docs/screenshots/program-output.png`, then include it here:
 
 ```markdown
 ![Program output](docs/screenshots/program-output.png)
@@ -62,7 +70,7 @@ Total credits: 234
 
 ## Reflection
 
-Working on this program helped me understand how the two classes work together. I kept a student's details private and used methods such as updateGPA and addCredits to change them. The course then uses the student objects to calculate the average GPA and find who has earned the most credits. This helped me see why it is useful to give each class a clear responsibility.
+Working on this program helped me understand how the two classes work together. I kept a student's details private and used methods such as `updateGPA` and `addCredits` to change them. The course then uses the student objects to calculate the average GPA and find who has earned the most credits. This helped me see why it is useful to give each class a clear responsibility.
 
 One part I had to think about was the unused spaces in the course array. I made the calculations skip those spaces so they only include enrolled students. I also added checks for invalid GPAs, negative credits, and incorrect indexes. These cases made me pay more attention to how the program should handle incomplete or invalid data.
 
