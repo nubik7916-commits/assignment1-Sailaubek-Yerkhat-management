@@ -12,7 +12,7 @@ The project uses private fields, constructors, getters and setters, loops, condi
 
 ### Student
 
-The constructor takes a name, ID, and major. GPA and credits start at 0.0 and 0. Getters and setters are provided for all five fields. `addCredits` increases earned credits, `updateGPA` changes the GPA, `isHonors` returns true for a GPA of at least 3.5, and `toString` prints a readable record.
+The constructor takes a name, ID, and major. Its private fields are `name`, `id`, `major`, `gpa`, and `credits`; GPA and credits start at 0.0 and 0. Getters and setters are provided for all five fields. `addCredits` increases earned credits, `updateGPA` changes the GPA, `isHonors` returns true for a GPA of at least 3.5, and `toString` prints a readable record.
 
 ### Course
 
@@ -24,7 +24,7 @@ The driver creates five students, updates their GPAs and credits, adds them to a
 
 ## Compile and run
 
-Install a Java Development Kit, open a terminal in the repository root, then run:
+Install a Java Development Kit and use the repository-root commands below. Alternatively, open a terminal in `src/` and run `javac *.java` followed by `java Main`.
 
 ```powershell
 javac -d out src/Student.java src/Course.java src/Main.java
@@ -64,15 +64,15 @@ These results show that the course calculation finds an average and a credit lea
 
 The screenshot below shows the program compiled and run in the Windows command prompt. It includes the compile and launch commands and complete output. ![Program output](docs/screenshots/photo_2026-12-09_03-06-37.jpg)
 
-```markdown
-![Program output](docs/screenshots/photo_2026-12-09_03-06-37.jpg)
-```
+
+
+
 
 ## Reflection
 
 Working on this program helped me understand how the two classes work together. I kept a student's details private and used methods such as `updateGPA` and `addCredits` to change them. The course then uses the student objects to calculate the average GPA and find who has earned the most credits. This helped me see why it is useful to give each class a clear responsibility.
 
-One part I had to think about was the unused spaces in the course array. I made the calculations skip those spaces so they only include enrolled students. I also added checks for invalid GPAs, negative credits, and incorrect indexes. These cases made me pay more attention to how the program should handle incomplete or invalid data.
+One part I had to think about was the unused spaces in the course array. I made the calculations skip those spaces so they only include enrolled students. I also added checks for invalid GPAs, negative credits, and incorrect indexes. These cases made me pay more attention to how the program should handle incomplete or invalid data. Keeping the fields private and validating changes inside `Student` means GPA and credit rules are checked in one place. This is encapsulation: the class protects its state and exposes controlled methods for updates.
 
 ## Repository layout
 
@@ -90,7 +90,7 @@ assignment1-Sailaubek-Yerkhat-management/
 
 ## Git workflow
 
-The project was added in small steps so the history shows how it developed:
+The list below highlights five milestones from the repository's 10-commit history:
 
 1. `init: add project structure`
 2. `feat(student): implement student records`
