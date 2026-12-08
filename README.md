@@ -90,7 +90,7 @@ assignment1-Sailaubek-Yerkhat-management/
 
 ## Git workflow
 
-The list below highlights five milestones from the repository's 10-commit history:
+The list below highlights five representative milestones from the repository's development history:
 
 1. `init: add project structure`
 2. `feat(student): implement student records`
