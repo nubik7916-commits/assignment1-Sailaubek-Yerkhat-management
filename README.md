@@ -1,39 +1,41 @@
 # Student Management System
 
-Assignment 1 for practicing Java classes, arrays, and object-oriented programming.
+A small Java assignment about student records. The program creates five students, puts them in a course, and prints a few results.
 
 ## Project overview
 
-This command-line program stores student records and demonstrates a few ways to work with them. The `Student` class holds a student's name, ID, major, GPA, and earned credits. The `Course` class keeps an array of enrolled students and calculates the average GPA and the student with the most credits. The `Main` class creates five students, updates their records, and prints course and class-wide summaries.
+There are three classes. `Student` stores one student's details. `Course` keeps an array of students and works out the course average and the student with the most credits. `Main` creates the sample data and prints the results.
 
-The project uses private fields, constructors, getters and setters, loops, conditionals, and arrays of objects. Basic checks reject blank text, GPAs outside 0.0–4.0, negative credits, and course indexes outside the array.
+The fields in `Student` are private. GPA is checked to stay between 0.0 and 4.0, and credits cannot be negative. The program also checks for blank names and invalid course positions.
 
 ## Class descriptions
 
 ### Student
 
-The constructor takes a name, ID, and major. Its private fields are `name`, `id`, `major`, `gpa`, and `credits`; GPA and credits start at 0.0 and 0. Getters and setters are provided for all five fields. `addCredits` increases earned credits, `updateGPA` changes the GPA, `isHonors` returns true for a GPA of at least 3.5, and `toString` prints a readable record.
+`Student` stores `name`, `id`, `major`, `gpa`, and `credits`. The constructor gets the first three values; GPA and credits begin at 0. Getters and setters are used to access the fields. `updateGPA` checks the GPA, `addCredits` adds credits, and `isHonors` is true when GPA is at least 3.5. `toString` prints the student on one line.
 
 ### Course
 
-A course has a name, instructor, and fixed-capacity `Student[]`. It stores student references in the array, demonstrating a has-a relationship. `addStudent` places a student in a selected position, `courseAverageGPA` averages occupied positions, and `highestCreditStudent` returns the enrolled student with the most credits. Empty positions are skipped. An empty course has an average of 0.0 and no highest-credit student.
+`Course` has a name, an instructor, and a fixed-size `Student[]`. `addStudent` puts a student in a chosen slot. `courseAverageGPA` averages the students in the array, and `highestCreditStudent` finds the one with the most credits. Both skip empty slots. For an empty course, the average is 0.0 and there is no highest-credit student.
 
 ### Main
 
-The driver creates five students, updates their GPAs and credits, adds them to a course, and prints the results. The static methods `getTopStudent`, `countHonors`, and `totalCredits` process the full student array. Empty entries are skipped.
+`Main` fills the array with five students, sets their GPAs and credits, and adds them to a course. It then prints the records and results. The three array methods are `getTopStudent`, `countHonors`, and `totalCredits`.
 
 ## Compile and run
 
-Install a Java Development Kit and use the repository-root commands below. Alternatively, open a terminal in `src/` and run `javac *.java` followed by `java Main`.
+From the repository folder, compile and run the program with:
 
 ```powershell
 javac -d out src/Student.java src/Course.java src/Main.java
 java -cp out Main
 ```
 
+Or open a terminal in `src/` and run `javac *.java`, then `java Main`.
+
 ## Example output
 
-The program was compiled and run with the sample records in `Main`. It produced:
+Names and values below are the sample data currently in `Main.java`:
 
 ```text
 STUDENTS
@@ -56,9 +58,9 @@ Total credits: 234
 
 ## Results and analysis
 
-The five GPAs add up to 17.75, so the course average is 17.75 divided by 5, or 3.55. Noah Reed has the most earned credits, with 60. Ava Patel has the highest GPA at 3.91. Maya Chen, Lena Park, and Ava Patel meet the honors cutoff of 3.5, giving three honors students. The five credit totals add up to 234.
+The five GPAs add up to 17.75. Dividing that by five gives the average, 3.55. Noah Reed has the most credits, 60, and Ava Patel has the highest GPA, 3.91. Maya, Lena, and Ava have GPAs of at least 3.5, so there are three honors students. The credits add up to 234. These totals match the program output.
 
-These results show that the course calculation finds an average and a credit leader, while the array methods find the top GPA, count honors students, and add earned credits. The current sample fills all five course positions; the methods also skip empty array positions when they occur.
+The sample fills all five course slots. The calculation methods also skip empty slots, so they can handle an array that is not full.
 
 ## Screenshot
 
@@ -66,9 +68,7 @@ These results show that the course calculation finds an average and a credit lea
 
 ## Reflection
 
-Working on this program helped me understand how the two classes work together. I kept a student's details private and used methods such as `updateGPA` and `addCredits` to change them. The course then uses the student objects to calculate the average GPA and find who has earned the most credits. This helped me see why it is useful to give each class a clear responsibility.
-
-One part I had to think about was the unused spaces in the course array. I made the calculations skip those spaces so they only include enrolled students. I also added checks for invalid GPAs, negative credits, and incorrect indexes. These cases made me pay more attention to how the program should handle incomplete or invalid data. Keeping the fields private and validating changes inside `Student` means GPA and credit rules are checked in one place. This is encapsulation: the class protects its state and exposes controlled methods for updates.
+This example shows how the classes split up the work. `Student` stores and checks one record, `Course` calculates results from the student array, and `Main` prints them. Keeping the GPA and credit checks in `Student` puts those rules in one place. The loops also skip empty array positions, which matters if fewer than five students are enrolled.
 
 ## Repository layout
 
@@ -86,12 +86,6 @@ assignment1-Sailaubek-Yerkhat-management/
 
 ## Git workflow
 
-The list below highlights five representative milestones from the repository's development history:
+The commit history shows the project being added in steps: the folder structure, the student and course classes, the driver, then the README and screenshot.
 
-1. `init: add project structure`
-2. `feat(student): implement student records`
-3. `feat(course): add course enrollment and calculations`
-4. `feat(driver): process student array`
-5. `docs(readme): add project report and run steps`
-
-The GitHub repository is the official project copy. Submit its repository URL in Moodle.
+Submit this repository's URL in Moodle.
