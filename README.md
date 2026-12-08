@@ -62,9 +62,9 @@ Total credits: 234
 
 ## Reflection
 
-Please adjust this section to match your own experience. While working on this program, I practiced keeping student data inside a class and using methods to update it. I also got more comfortable looping through an array of objects and handling empty positions.
+Working on this program helped me understand how the two classes work together. I kept a student's details private and used methods such as updateGPA and addCredits to change them. The course then uses the student objects to calculate the average GPA and find who has earned the most credits. This helped me see why it is useful to give each class a clear responsibility.
 
-One part I had to think through was how the course should calculate its average while some positions in the array were still empty. I decided to count only students that had been added. Keeping the course calculations in `Course` and the whole-array calculations in separate methods made the program easier for me to follow.
+One part I had to think about was the unused spaces in the course array. I made the calculations skip those spaces so they only include enrolled students. I also added checks for invalid GPAs, negative credits, and incorrect indexes. These cases made me pay more attention to how the program should handle incomplete or invalid data.
 
 ## Repository layout
 
