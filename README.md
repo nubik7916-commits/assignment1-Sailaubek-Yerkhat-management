@@ -62,11 +62,7 @@ These results show that the course calculation finds an average and a credit lea
 
 ## Screenshot
 
-The screenshot below shows the program compiled and run in the Windows command prompt. It includes the compile and launch commands and complete output. ![Program output](docs/screenshots/photo_2026-12-09_03-06-37.jpg)
-
-
-
-
+![Program output](docs/screenshots/photo_2026-12-09_03-06-37.jpg)
 
 ## Reflection
 
