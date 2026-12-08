@@ -62,10 +62,10 @@ These results show that the course calculation finds an average and a credit lea
 
 ## Screenshot
 
-Add a screenshot of the program running in a terminal as `docs/screenshots/program-output.png`, then include it here:
+The screenshot below shows the program compiled and run in the Windows command prompt. It includes the compile and launch commands and complete output. ![Program output](docs/screenshots/photo_2026-12-09_03-06-37.jpg)
 
 ```markdown
-![Program output](docs/screenshots/program-output.png)
+![Program output](docs/screenshots/photo_2026-12-09_03-06-37.jpg)
 ```
 
 ## Reflection
