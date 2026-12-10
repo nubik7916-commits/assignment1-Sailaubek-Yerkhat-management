@@ -64,7 +64,7 @@ The sample fills all five course slots. The calculation methods also skip empty 
 
 ## Screenshot
 
-![Program output](docs/screenshots/photo_2026-12-09_03-06-37.jpg)
+![Program output](docs/screenshots/program-output.jpg.jpg)
 
 ## Reflection
 
