@@ -88,4 +88,4 @@ assignment1-Sailaubek-Yerkhat-management/
 
 The commit history shows the project being added in steps: the folder structure, the student and course classes, the driver, then the README and screenshot.
 
-Submit this repository's URL in Moodle.
+
